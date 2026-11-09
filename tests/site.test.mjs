@@ -11,6 +11,10 @@ test("rotas essenciais e 404 existem", async () => {
   const app = await readFile("src/App.jsx", "utf8");
   for (const route of ["/condominio", "/educacao-ambiental", "/materiais-reciclaveis", "/privacidade", "*"]) assert.match(app, new RegExp(`path=\\"${route.replace("*", "\\*")}\\"`));
 });
+test("estilos globais são carregados na entrada do site", async () => {
+  const main = await readFile("src/main.jsx", "utf8");
+  assert.match(main, /import ["']\.\/styles\/style\.css["']/);
+});
 test("seção Nosso impacto tem 3 números e o período de referência", async () => {
   const { impacto } = await import("../src/data/impacto.js");
   assert.equal(impacto.numeros.length, 3);
