@@ -8,7 +8,6 @@ export default function Materiais() {
     <article className="privacy-content">
       <p className="eyebrow">Separação responsável</p>
       <h1>Como preparar os recicláveis</h1>
-      <p>A lista oficial de materiais aceitos pela Ecolimpo está em validação. Para evitar orientação incorreta, confirme itens específicos antes de descartá-los.</p>
       <h2>Antes da coleta</h2>
       <ul><li>Esvazie as embalagens.</li><li>Mantenha os recicláveis secos e separados dos resíduos orgânicos.</li><li>Proteja partes cortantes para reduzir o risco de acidentes.</li><li>Não misture resíduos de saúde, eletrônicos, lâmpadas ou produtos químicos.</li></ul>
       <h2>Destinação especial</h2>
