@@ -3417,3 +3417,16 @@ button, input, textarea, select { font: inherit; }
     grid-template-columns: 1fr;
   }
 }
+
+/* Tabela de horários da coleta: no celular, cada linha vira um cartão */
+@media (max-width: 767px) {
+  .tabela-wrapper { margin-inline: 0; padding-inline: 0; overflow-x: visible; }
+  .tabela-slu { min-width: 0; text-transform: none; }
+  .tabela-slu thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .tabela-slu, .tabela-slu tbody, .tabela-slu tr, .tabela-slu td { display: block; width: 100%; }
+  .tabela-slu tr { margin-bottom: 14px; border: 1px solid var(--border); border-radius: var(--radius); background: #fff; overflow: hidden; }
+  .tabela-slu td, .tabela-slu tbody tr:nth-child(even) td { padding: 10px 16px; border: 0; color: var(--text); background: #fff; font-size: 1rem; text-align: left; }
+  .tabela-slu td:nth-child(2), .tabela-slu td:nth-child(3) { text-align: left; }
+  .tabela-slu td:first-child { padding-top: 14px; color: var(--brand-blue-dark); font-weight: 800; background: var(--surface-soft); }
+  .tabela-slu td::before { content: attr(data-label); display: block; color: var(--brand-green-dark); font-size: .75rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+}

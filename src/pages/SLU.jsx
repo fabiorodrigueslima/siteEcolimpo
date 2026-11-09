@@ -3,6 +3,17 @@ import { FaTruck, FaRecycle, FaMapMarkerAlt, FaLeaf } from "react-icons/fa";
 import Seo from "../components/Seo";
 import { whatsappMessages, whatsappUrl } from "../data/site";
 
+// Dias e turnos da coleta seletiva. Cada item vira uma linha da tabela
+// (computador) ou um cartão (celular).
+const horarios = [
+    { regiao: "Jardins Mangueiral, Jardim Botânico III e Av. Marginal DF 001", frequencia: "Segunda e quinta", turno: "Manhã" },
+    { regiao: "Bairros São José, São Francisco e Centro", frequencia: "Terça", turno: "Manhã" },
+    { regiao: "B. Vila Nova Ruas 12 até 54, B. Bela Vista e Res. do Bosque", frequencia: "Quarta e sexta", turno: "Manhã" },
+    { regiao: "Av. São Sebastião e Res. Oeste Quadras 201 até 206 e 301 até 307", frequencia: "Terça e quinta", turno: "Tarde" },
+    { regiao: "Av. Comercial, B. São Bartolomeu Quadras 1 e 2, B. Tradicional, Res. Oeste Quadras 101 até 104, Ruas 12, 13, 14, 15A e 16 e Morro Azul", frequencia: "Segunda e quarta", turno: "Tarde" },
+    { regiao: "Bairros São José, São Francisco e Centro", frequencia: "Sexta", turno: "Tarde" },
+];
+
 export default function SLU() {
     return (
         <main className="slu-page" id="conteudo">
@@ -48,44 +59,13 @@ export default function SLU() {
                                 </thead>
 
                                 <tbody>
-                                    <tr>
-                                        <td>Jardins Mangueiral, Jardim Botânico III e Av. Marginal DF 001</td>
-                                        <td>Segunda e quinta</td>
-                                        <td>Manhã</td>
-                                    </tr>
-
-                                    <tr>
-                                        <td>Bairros São José, São Francisco e Centro</td>
-                                        <td>Terça</td>
-                                        <td>Manhã</td>
-                                    </tr>
-
-                                    <tr>
-                                        <td>B. Vila Nova Ruas 12 até 54, B. Bela Vista e Res. do Bosque</td>
-                                        <td>Quarta e sexta</td>
-                                        <td>Manhã</td>
-                                    </tr>
-
-                                    <tr>
-                                        <td>Av. São Sebastião e Res. Oeste Quadras 201 até 206 e 301 até 307</td>
-                                        <td>Terça e quinta</td>
-                                        <td>Tarde</td>
-                                    </tr>
-
-                                    <tr>
-                                        <td>
-                                            Av. Comercial, B. São Bartolomeu Quadras 1 e 2, B. Tradicional,
-                                            Res. Oeste Quadras 101 até 104, Ruas 12, 13, 14, 15A e 16 e Morro Azul
-                                        </td>
-                                        <td>Segunda e quarta</td>
-                                        <td>Tarde</td>
-                                    </tr>
-
-                                    <tr>
-                                        <td>Bairros São José, São Francisco e Centro</td>
-                                        <td>Sexta</td>
-                                        <td>Tarde</td>
-                                    </tr>
+                                    {horarios.map(({ regiao, frequencia, turno }) => (
+                                        <tr key={`${regiao}-${frequencia}-${turno}`}>
+                                            <td data-label="Região atendida">{regiao}</td>
+                                            <td data-label="Frequência">{frequencia}</td>
+                                            <td data-label="Turno">{turno}</td>
+                                        </tr>
+                                    ))}
                                 </tbody>
                             </table>
                         </div>
