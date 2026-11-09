@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { FaFacebookF, FaMapMarkerAlt, FaWhatsapp } from "react-icons/fa";
+import { FaFacebookF, FaInstagram, FaMapMarkerAlt, FaWhatsapp } from "react-icons/fa";
 import { MdEmail, MdPhone } from "react-icons/md";
 import { site, whatsappUrl } from "../data/site";
 
@@ -28,6 +28,7 @@ export default function Footer() {
           <a href={`mailto:${site.email}`}><MdEmail aria-hidden="true" />{site.email}</a>
           <a href={whatsappUrl("Olá! Gostaria de falar com a Cooperativa Ecolimpo.")} target="_blank" rel="noopener noreferrer"><FaWhatsapp aria-hidden="true" />WhatsApp</a>
           <a href={site.facebook} target="_blank" rel="noopener noreferrer"><FaFacebookF aria-hidden="true" />Facebook</a>
+          <a href={site.instagram} target="_blank" rel="noopener noreferrer"><FaInstagram aria-hidden="true" />Instagram</a>
         </div>
       </div>
       <div className="footer-bottom">© {new Date().getFullYear()} Cooperativa Ecolimpo. Todos os direitos reservados.</div>
