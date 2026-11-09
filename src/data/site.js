@@ -9,7 +9,7 @@ export const site = {
   address: "ADE PRO-DF CJ.01 Lote 9, Bonsucesso, São Sebastião - DF",
   mapsUrl: "https://www.google.com/maps/place/Cooperativa+Ecolimpo/@-15.9096639,-47.7798037,17z",
   facebook: "https://www.facebook.com/cooperativaecolimpo/",
-  shareImage: "/logo-ecolimpo.png",
+  shareImage: "/og-ecolimpo.jpg",
   mapsEmbed: "https://www.google.com/maps?q=-15.9096691,-47.7772288&z=17&output=embed",
 };
 

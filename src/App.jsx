@@ -3,6 +3,7 @@ import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import WhatsAppButton from "./components/WhatsAppButton";
+import Estatisticas from "./components/Estatisticas";
 import Home from "./pages/Home";
 import QuemSomos from "./pages/QuemSomos";
 import EducacaoAmbiental from "./pages/EducacaoAmbiental";
@@ -42,6 +43,7 @@ export default function App() {
       </Routes>
       <Footer />
       <WhatsAppButton />
+      <Estatisticas />
     </BrowserRouter>
   );
 }

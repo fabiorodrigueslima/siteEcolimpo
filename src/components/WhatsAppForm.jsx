@@ -1,6 +1,7 @@
 import { useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { whatsappUrl } from "../data/site";
+import { registrarCliqueWhatsApp } from "../estatisticas";
 
 export default function WhatsAppForm({ context, fields }) {
   const [values, setValues] = useState(Object.fromEntries(fields.map(({ name }) => [name, ""])));
@@ -16,6 +17,7 @@ export default function WhatsAppForm({ context, fields }) {
     }
     setError("");
     const details = fields.map(({ label, name }) => `${label}: ${values[name].trim()}`).join("\n");
+    registrarCliqueWhatsApp(`Formulário: ${context}`);
     window.open(whatsappUrl(`Olá! Vim pelo site da Ecolimpo.\nAssunto: ${context}\n\n${details}`), "_blank", "noopener,noreferrer");
   }
 

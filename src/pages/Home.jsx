@@ -1,8 +1,9 @@
 import { Link } from "react-router-dom";
 import { FaBuilding, FaChalkboardTeacher, FaHandsHelping, FaRecycle, FaTruck, FaUsers } from "react-icons/fa";
-import Cooperados from "../assets/Img/Cooperados.jpeg";
+import Cooperados from "../assets/fotos/cooperados.webp";
 import Seo from "../components/Seo";
 import { areasServed, whatsappMessages, whatsappUrl } from "../data/site";
+import { impacto } from "../data/impacto";
 
 const services = [
   { icon: FaTruck, title: "Coleta seletiva", text: "Coleta e encaminhamento correto dos materiais recicláveis." },
@@ -28,12 +29,10 @@ export default function Home() {
           <div className="button-row">
             <Link className="button button-primary" to="/condominio#proposta-condominio">Solicitar uma proposta</Link>
             <a className="button button-whatsapp" href={whatsappUrl(whatsappMessages.geral)} target="_blank" rel="noopener noreferrer">Falar pelo WhatsApp</a>
-            <Link className="button button-secondary" to="/coleta-seletiva/slu">Consultar dias da coleta</Link>
-            <Link className="button button-secondary" to="/educacao-ambiental#solicitar-acao">Solicitar palestra</Link>
           </div>
         </div>
         <div className="hero-image">
-          <img src={Cooperados} alt="Cooperados da Ecolimpo reunidos" width="722" height="542" fetchPriority="high" />
+          <img src={Cooperados} alt="Cooperados da Ecolimpo reunidos sob uma tenda, com uniformes laranja e cinza" width="722" height="710" fetchPriority="high" />
         </div>
       </section>
 
@@ -43,10 +42,26 @@ export default function Home() {
           <h2>Cooperação que transforma resíduos em oportunidade</h2>
         </div>
         <div>
-          <p>Fundada em São Sebastião - DF em julho de 2013, a Cooperativa de Trabalho de Catadores Ecolimpo é formada exclusivamente por catadores de materiais recicláveis.</p>
+          <p>Com sede em São Sebastião - DF, a Cooperativa de Trabalho de Catadores Ecolimpo é formada exclusivamente por catadores de materiais recicláveis.</p>
           <p>A cooperativa promove separação correta, geração de trabalho e renda e ações de educação ambiental, atuando nas regiões confirmadas nas rotas de coleta e parcerias.</p>
           <Link className="text-link" to="/quem-somos">Conheça a cooperativa →</Link>
         </div>
+      </section>
+
+      <section className="section impacto-section" aria-labelledby="titulo-impacto">
+        <div className="section-heading">
+          <p className="eyebrow">Resultados</p>
+          <h2 id="titulo-impacto">Nosso impacto</h2>
+        </div>
+        <ul className="impacto-grid">
+          {impacto.numeros.map(({ valor, descricao }) => (
+            <li key={valor}>
+              <strong>{valor}</strong>
+              <span>{descricao}</span>
+            </li>
+          ))}
+        </ul>
+        <p className="impacto-periodo">{impacto.periodo}</p>
       </section>
 
       <section className="section section-tinted">
