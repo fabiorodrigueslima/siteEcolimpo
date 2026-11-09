@@ -16,4 +16,4 @@ Antes de publicar números, listas ou informações pessoais, a Ecolimpo deve fo
 - Nomes e cargos da diretoria/equipe que podem ser divulgados; telefones pessoais foram removidos.
 - Regras oficiais para ingresso, rotina, horários, produção e repasses de cooperados.
 - Prazo interno de conservação e exclusão de dados recebidos por WhatsApp/e-mail.
-- URL oficial do Instagram, caso exista.
+- [x] URL oficial do Instagram — **preenchido**: https://www.instagram.com/cooperativa.ecolimpo/ (@cooperativa.ecolimpo), no rodapé e na página de Contato.
