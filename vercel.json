@@ -10,7 +10,7 @@
     { "source": "/contato", "destination": "/contato/index.html" },
     { "source": "/privacidade", "destination": "/privacidade/index.html" },
     {
-      "source": "/((?!sitemap.xml|robots.txt|Nova-logo.png|favicon.svg|icons.svg|assets/.*).*)",
+      "source": "/((?!sitemap.xml|robots.txt|Nova-logo.png|assets/.*).*)",
       "destination": "/index.html"
     }
   ],
