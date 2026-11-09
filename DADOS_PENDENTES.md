@@ -2,7 +2,11 @@
 
 Antes de publicar números, listas ou informações pessoais, a Ecolimpo deve fornecer a fonte, a data de atualização e a autorização correspondente.
 
-- Resultados mensuráveis: toneladas triadas/coletadas, número de cooperados ou famílias, pessoas alcançadas e período de referência.
+- [x] Resultados mensuráveis — **preenchido** em `src/data/impacto.js` (período: outubro de 2025 a setembro de 2026):
+  - [x] Toneladas de material reciclável vendidas em 1 ano: mais de 400 toneladas.
+  - [x] Número de cooperados: 30.
+  - [x] Casas atendidas com coleta seletiva em condomínios: mais de 1.200.
+  - [ ] Pessoas alcançadas por educação ambiental (ainda não informado).
 - Lista oficial de materiais aceitos, não aceitos e itens sujeitos a destinação especial.
 - Data da última validação das rotas do SLU e procedimento aplicável a feriados ou mudanças emergenciais.
 - Documento que confirma regiões atendidas fora das rotas públicas do SLU.

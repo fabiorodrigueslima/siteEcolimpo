@@ -3,6 +3,7 @@ import { FaBuilding, FaChalkboardTeacher, FaHandsHelping, FaRecycle, FaTruck, Fa
 import Cooperados from "../assets/Img/Cooperados.jpeg";
 import Seo from "../components/Seo";
 import { areasServed, whatsappMessages, whatsappUrl } from "../data/site";
+import { impacto } from "../data/impacto";
 
 const services = [
   { icon: FaTruck, title: "Coleta seletiva", text: "Coleta e encaminhamento correto dos materiais recicláveis." },
@@ -47,6 +48,22 @@ export default function Home() {
           <p>A cooperativa promove separação correta, geração de trabalho e renda e ações de educação ambiental, atuando nas regiões confirmadas nas rotas de coleta e parcerias.</p>
           <Link className="text-link" to="/quem-somos">Conheça a cooperativa →</Link>
         </div>
+      </section>
+
+      <section className="section impacto-section" aria-labelledby="titulo-impacto">
+        <div className="section-heading">
+          <p className="eyebrow">Resultados</p>
+          <h2 id="titulo-impacto">Nosso impacto</h2>
+        </div>
+        <ul className="impacto-grid">
+          {impacto.numeros.map(({ valor, descricao }) => (
+            <li key={valor}>
+              <strong>{valor}</strong>
+              <span>{descricao}</span>
+            </li>
+          ))}
+        </ul>
+        <p className="impacto-periodo">{impacto.periodo}</p>
       </section>
 
       <section className="section section-tinted">

@@ -427,6 +427,15 @@ button, input, textarea, select { font: inherit; }
 .impact-grid article { padding: 24px; border: 1px solid rgba(255,255,255,.2); border-radius: var(--radius); background: rgba(255,255,255,.08); }
 .impact-grid strong { display: block; font-size: clamp(2rem, 4vw, 3rem); color: var(--brand-lime); }
 .impact-grid span { display: block; }
+.impacto-section { color: #fff; background: var(--brand-blue-dark); }
+.impacto-section h2, .impacto-section .eyebrow { color: #fff; }
+.impacto-section .eyebrow { color: var(--brand-lime); }
+.impacto-grid { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; padding: 0; }
+.impacto-grid li { padding: 28px 24px; border: 1px solid rgba(255,255,255,.2); border-radius: var(--radius); background: rgba(255,255,255,.08); text-align: center; }
+.impacto-grid strong { display: block; margin-bottom: 8px; color: var(--brand-lime); font-size: clamp(1.8rem, 3.6vw, 2.6rem); line-height: 1.1; }
+.impacto-grid span { display: block; color: #e6f0f4; font-size: 1.05rem; }
+.impacto-periodo { margin-top: 22px; color: #c6d7de; font-size: .85rem; text-align: center; }
+@media (max-width: 720px) { .impacto-grid { grid-template-columns: 1fr; } }
 .materials-section { max-width: var(--content); display: grid; grid-template-columns: 1fr 1fr; gap: 38px; align-items: center; }
 .materials-section > * { margin: 0; }
 .confirm-card { padding: 28px; border: 2px dashed var(--brand-green); border-radius: var(--radius); background: var(--surface-soft); }
