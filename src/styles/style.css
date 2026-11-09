@@ -3430,3 +3430,8 @@ button, input, textarea, select { font: inherit; }
   .tabela-slu td:first-child { padding-top: 14px; color: var(--brand-blue-dark); font-weight: 800; background: var(--surface-soft); }
   .tabela-slu td::before { content: attr(data-label); display: block; color: var(--brand-green-dark); font-size: .75rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
 }
+
+/* Galeria de fotos (página Educação ambiental) */
+.foto-galeria { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.foto-galeria img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); box-shadow: var(--sombra-card); }
+@media (max-width: 720px) { .foto-galeria { grid-template-columns: 1fr; } }

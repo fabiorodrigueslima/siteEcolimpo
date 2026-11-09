@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { FaBuilding, FaChalkboardTeacher, FaHandsHelping, FaRecycle, FaTruck, FaUsers } from "react-icons/fa";
-import Cooperados from "../assets/Img/Cooperados.jpeg";
+import Cooperados from "../assets/fotos/cooperados.webp";
 import Seo from "../components/Seo";
 import { areasServed, whatsappMessages, whatsappUrl } from "../data/site";
 import { impacto } from "../data/impacto";
@@ -34,7 +34,7 @@ export default function Home() {
           </div>
         </div>
         <div className="hero-image">
-          <img src={Cooperados} alt="Cooperados da Ecolimpo reunidos" width="722" height="542" fetchPriority="high" />
+          <img src={Cooperados} alt="Cooperados da Ecolimpo reunidos sob uma tenda, com uniformes laranja e cinza" width="722" height="710" fetchPriority="high" />
         </div>
       </section>
 
