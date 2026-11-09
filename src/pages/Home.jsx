@@ -29,8 +29,6 @@ export default function Home() {
           <div className="button-row">
             <Link className="button button-primary" to="/condominio#proposta-condominio">Solicitar uma proposta</Link>
             <a className="button button-whatsapp" href={whatsappUrl(whatsappMessages.geral)} target="_blank" rel="noopener noreferrer">Falar pelo WhatsApp</a>
-            <Link className="button button-secondary" to="/coleta-seletiva/slu">Consultar dias da coleta</Link>
-            <Link className="button button-secondary" to="/educacao-ambiental#solicitar-acao">Solicitar palestra</Link>
           </div>
         </div>
         <div className="hero-image">
