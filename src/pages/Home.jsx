@@ -43,7 +43,7 @@ export default function Home() {
           <h2>Cooperação que transforma resíduos em oportunidade</h2>
         </div>
         <div>
-          <p>Fundada em São Sebastião - DF em julho de 2013, a Cooperativa de Trabalho de Catadores Ecolimpo é formada exclusivamente por catadores de materiais recicláveis.</p>
+          <p>Com sede em São Sebastião - DF, a Cooperativa de Trabalho de Catadores Ecolimpo é formada exclusivamente por catadores de materiais recicláveis.</p>
           <p>A cooperativa promove separação correta, geração de trabalho e renda e ações de educação ambiental, atuando nas regiões confirmadas nas rotas de coleta e parcerias.</p>
           <Link className="text-link" to="/quem-somos">Conheça a cooperativa →</Link>
         </div>
