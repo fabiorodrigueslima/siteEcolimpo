@@ -56,7 +56,7 @@ export default function Home() {
         <ul className="impacto-grid">
           {impacto.numeros.map(({ valor, descricao }) => (
             <li key={valor}>
-              <strong>{valor}</strong>
+              <strong data-contar>{valor}</strong>
               <span>{descricao}</span>
             </li>
           ))}
