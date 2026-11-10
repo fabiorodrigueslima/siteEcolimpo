@@ -64,17 +64,38 @@ export default function Efeitos() {
     if (semMovimento() || !("IntersectionObserver" in window)) return;
     document.documentElement.classList.add("efeitos");
 
+    function mostrar(el) {
+      if (el.classList.contains("revelado")) return;
+      el.classList.add("revelado");
+      observador.unobserve(el);
+      el.querySelectorAll("[data-contar]").forEach(contar);
+      const atraso = parseFloat(el.style.transitionDelay) || 0;
+      window.setTimeout(() => { el.style.transitionDelay = ""; }, atraso * 1000 + 900);
+    }
+
     const observador = new IntersectionObserver((entradas) => {
       for (const entrada of entradas) {
-        if (!entrada.isIntersecting) continue;
-        const el = entrada.target;
-        el.classList.add("revelado");
-        observador.unobserve(el);
-        el.querySelectorAll("[data-contar]").forEach(contar);
-        const atraso = parseFloat(el.style.transitionDelay) || 0;
-        window.setTimeout(() => { el.style.transitionDelay = ""; }, atraso * 1000 + 900);
+        if (entrada.isIntersecting) mostrar(entrada.target);
       }
     }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+
+    // Garantia: com rolagem rápida, pulo por link (#) ou tecla End, o observador
+    // pode "pular" alguns elementos. Tudo o que já chegou à tela ou ficou para trás
+    // é mostrado na hora, para nada ficar escondido.
+    let agendado = false;
+    function mostrarPassados() {
+      agendado = false;
+      document.querySelectorAll(".revelar:not(.revelado)").forEach((el) => {
+        if (el.getBoundingClientRect().top < window.innerHeight) mostrar(el);
+      });
+    }
+    function aoRolar() {
+      if (agendado) return;
+      agendado = true;
+      window.setTimeout(mostrarPassados, 80);
+    }
+    window.addEventListener("scroll", aoRolar, { passive: true });
+    window.addEventListener("resize", aoRolar, { passive: true });
 
     const espera = window.setTimeout(() => {
       document.querySelectorAll(SELETORES).forEach((el) => {
@@ -85,10 +106,16 @@ export default function Efeitos() {
         el.classList.add("revelar");
         observador.observe(el);
       });
+      aoRolar();
     }, 0);
+    // Verifica de novo logo depois de abrir: o pulo para um link (#) acontece depois da montagem.
+    const checagens = [400, 1200].map((ms) => window.setTimeout(mostrarPassados, ms));
 
     return () => {
       window.clearTimeout(espera);
+      checagens.forEach((id) => window.clearTimeout(id));
+      window.removeEventListener("scroll", aoRolar);
+      window.removeEventListener("resize", aoRolar);
       observador.disconnect();
     };
   }, [pathname]);
