@@ -6,6 +6,7 @@ import {
 } from "react-icons/fa";
 import Seo from "../components/Seo";
 import { whatsappMessages, whatsappUrl } from "../data/site";
+import TriagemImg from "../assets/fotos/triagem-cooperadas.webp";
 
 const destaques = [
     [FaHandshake, "Você se torna sócio", "Participa da cooperativa conforme estatuto, regimento e decisões de assembleia."],
@@ -71,6 +72,7 @@ export default function SocioCooperado() {
                     </p>
                 </div>
                 <div className="card-stack">
+                    <img className="foto-destaque" src={TriagemImg} alt="Cooperadas da Ecolimpo, de luvas e máscaras, separam recicláveis na esteira do galpão" width="898" height="674" loading="lazy" decoding="async" />
                     {destaques.map(([Icon, titulo, texto]) => (
                         <article className="info-card" key={titulo}>
                             <Icon aria-hidden="true" />

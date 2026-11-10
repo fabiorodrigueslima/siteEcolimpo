@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import Seo from "../components/Seo";
 import { whatsappMessages, whatsappUrl } from "../data/site";
+import MaterialImg from "../assets/fotos/material-chegando-galpao.webp";
 
 export default function Materiais() {
   return <main id="conteudo" className="simple-page">
@@ -8,6 +9,7 @@ export default function Materiais() {
     <article className="privacy-content">
       <p className="eyebrow">Separação responsável</p>
       <h1>Como preparar os recicláveis</h1>
+      <img className="foto-destaque" src={MaterialImg} alt="Materiais recicláveis, como papelão, plásticos e isopor, chegando ao galpão da Ecolimpo ao lado da esteira de triagem" width="1200" height="900" decoding="async" />
       <h2>Antes da coleta</h2>
       <ul><li>Esvazie as embalagens.</li><li>Mantenha os recicláveis secos e separados dos resíduos orgânicos.</li><li>Proteja partes cortantes para reduzir o risco de acidentes.</li><li>Não misture resíduos de saúde, eletrônicos, lâmpadas ou produtos químicos.</li></ul>
       <h2>Destinação especial</h2>

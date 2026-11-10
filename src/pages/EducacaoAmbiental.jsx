@@ -3,10 +3,12 @@ import WhatsAppForm from "../components/WhatsAppForm";
 import EducacaoImg from "../assets/fotos/educacao-ambiental-escola.webp";
 import PalestraImg from "../assets/fotos/palestra-estudantes.webp";
 import AtividadeImg from "../assets/fotos/atividade-escola.webp";
+import EstandeImg from "../assets/fotos/estande-reciclaveis.webp";
 
 const fotos = [
   { src: PalestraImg, alt: "Estudantes reunidos em sala durante uma palestra de educação ambiental da Ecolimpo", width: 697, height: 439 },
   { src: AtividadeImg, alt: "Cooperados da Ecolimpo conduzem uma atividade com alunos sentados no pátio de uma escola", width: 900, height: 1200 },
+  { src: EstandeImg, alt: "Estande da Ecolimpo com amostras de materiais recicláveis separados, como um saco de plástico do tipo PS", width: 1200, height: 900 },
 ];
 
 const services = ["Palestras", "Rodas de conversa", "Gincanas sustentáveis", "Oficinas", "Campanhas de conscientização"];
