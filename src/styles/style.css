@@ -2869,3 +2869,9 @@ button, input, textarea, select { font: inherit; }
 .contato-redes { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; }
 .contato-redes h3 { flex-basis: 100%; margin: 0 0 4px; }
 .contato-redes a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 700; }
+
+/* Foto de destaque dentro de textos e colunas (Materiais, Quem somos, SLU, Sócio) */
+.foto-destaque { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; margin: 18px 0; border-radius: var(--radius); box-shadow: var(--sombra-card); }
+.card-stack .foto-destaque { margin: 0; }
+/* Galeria com 3 fotos lado a lado no computador */
+.foto-galeria { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }

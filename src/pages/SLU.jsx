@@ -1,6 +1,7 @@
 import { FaTruck, FaRecycle, FaMapMarkerAlt, FaLeaf } from "react-icons/fa";
 import Seo from "../components/Seo";
 import { whatsappMessages, whatsappUrl } from "../data/site";
+import FardosImg from "../assets/fotos/fardos-papelao.webp";
 
 // Dias e turnos da coleta seletiva. Cada item vira uma linha da tabela
 // (computador) ou um cartão (celular).
@@ -92,11 +93,14 @@ export default function SLU() {
                         Sebastião, Jardim Mangueiral, Jardim Botânico III e Avenida Marginal DF 001.
                     </p>
                 </div>
-                <article className="info-card">
-                    <FaTruck aria-hidden="true" />
-                    <h3>Atendimento SLU</h3>
-                    <p>Coleta, transporte e encaminhamento correto dos materiais recicláveis.</p>
-                </article>
+                <div className="card-stack">
+                    <img className="foto-destaque" src={FardosImg} alt="Fardos de papelão prensado no galpão da Ecolimpo, prontos para seguir para a reciclagem" width="1200" height="675" loading="lazy" decoding="async" />
+                    <article className="info-card">
+                        <FaTruck aria-hidden="true" />
+                        <h3>Atendimento SLU</h3>
+                        <p>Coleta, transporte e encaminhamento correto dos materiais recicláveis.</p>
+                    </article>
+                </div>
             </section>
 
             <section className="section section-tinted">
