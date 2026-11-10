@@ -2875,3 +2875,48 @@ button, input, textarea, select { font: inherit; }
 .card-stack .foto-destaque { margin: 0; }
 /* Galeria com 3 fotos lado a lado no computador */
 .foto-galeria { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+
+/* ================= EFEITOS (componente Efeitos.jsx) ================= */
+/* Entrada suave ao rolar: só existe quando o JavaScript liga a classe "efeitos" no <html>. */
+html.efeitos .revelar { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1), box-shadow .3s ease, border-color .3s ease; }
+html.efeitos .revelar.revelado { opacity: 1; transform: none; }
+
+/* Abertura do topo de cada página */
+@keyframes subir-suave { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+.hero-content, .page-title, .page-hero > div:first-child { animation: subir-suave .8s cubic-bezier(.2,.7,.2,1) backwards; }
+.hero-image, .page-hero > img { animation: subir-suave .9s .15s cubic-bezier(.2,.7,.2,1) backwards; }
+
+/* Cartões: sobem um pouco ao passar o mouse */
+.info-card, .process-grid li, .impacto-grid li, .area-list li { transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease, background-color .3s ease; }
+.info-card:hover, html.efeitos .info-card.revelado:hover { transform: translateY(-5px); border-color: var(--brand-green); box-shadow: 0 18px 40px rgba(3,43,73,.12); }
+.process-grid li:hover, html.efeitos .process-grid li.revelado:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(3,43,73,.10); }
+.area-list li:hover, html.efeitos .area-list li.revelado:hover { transform: translateY(-3px); border-color: var(--brand-green); }
+.impacto-grid li:hover, html.efeitos .impacto-grid li.revelado:hover { transform: translateY(-4px); background: rgba(255,255,255,.13); }
+.info-card svg { transition: transform .3s ease; }
+.info-card:hover svg { transform: scale(1.12); }
+
+/* Botões e links */
+.button { transition: transform .2s ease, box-shadow .2s ease, background-color .2s ease, color .2s ease; }
+.button:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(3,43,73,.18); }
+.button:active { transform: translateY(0); box-shadow: none; }
+.text-link { transition: color .2s ease, text-underline-offset .2s ease; }
+.text-link:hover { text-underline-offset: 7px; }
+
+/* Fotos: aproximação leve ao passar o mouse */
+.foto-destaque, .foto-galeria img, .page-hero img, .hero-image img { transition: transform .6s cubic-bezier(.2,.7,.2,1), box-shadow .6s ease, opacity .7s ease; }
+.foto-destaque:hover, .foto-galeria img:hover, .page-hero img:hover, .hero-image img:hover,
+html.efeitos .foto-destaque.revelado:hover, html.efeitos .foto-galeria img.revelado:hover { transform: scale(1.02); box-shadow: 0 22px 48px rgba(3,43,73,.18); }
+
+/* Menu: sombra ao rolar a página; botão do WhatsApp */
+.navbar { transition: box-shadow .3s ease, background-color .3s ease; }
+.navbar.navbar-rolada { box-shadow: 0 10px 30px rgba(3,43,73,.12); }
+.whatsapp-float { transition: transform .2s ease, box-shadow .2s ease; }
+.whatsapp-float:hover { transform: translateY(-3px) scale(1.04); box-shadow: 0 14px 32px rgba(0,0,0,.28); }
+
+/* Quem pediu "reduzir movimento" no sistema não vê animações */
+@media (prefers-reduced-motion: reduce) {
+  .hero-content, .page-title, .page-hero > div:first-child, .hero-image, .page-hero > img { animation: none; }
+  html.efeitos .revelar { opacity: 1; transform: none; }
+  .info-card:hover, .process-grid li:hover, .area-list li:hover, .impacto-grid li:hover, .button:hover,
+  .foto-destaque:hover, .foto-galeria img:hover, .page-hero img:hover, .hero-image img:hover, .whatsapp-float:hover { transform: none; }
+}

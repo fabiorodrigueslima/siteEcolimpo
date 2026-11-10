@@ -15,6 +15,14 @@ test("estilos globais são carregados na entrada do site", async () => {
   const main = await readFile("src/main.jsx", "utf8");
   assert.match(main, /import ["']\.\/styles\/style\.css["']/);
 });
+test("efeitos estão ligados e respeitam quem pede menos movimento", async () => {
+  const app = await readFile("src/App.jsx", "utf8");
+  assert.match(app, /<Efeitos \/>/);
+  const efeitos = await readFile("src/components/Efeitos.jsx", "utf8");
+  assert.match(efeitos, /prefers-reduced-motion/);
+  const css = await readFile("src/styles/style.css", "utf8");
+  assert.match(css, /html\.efeitos \.revelar \{/);
+});
 test("seção Nosso impacto tem 3 números e o período de referência", async () => {
   const { impacto } = await import("../src/data/impacto.js");
   assert.equal(impacto.numeros.length, 3);

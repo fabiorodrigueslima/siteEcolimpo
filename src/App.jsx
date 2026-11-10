@@ -4,6 +4,7 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import WhatsAppButton from "./components/WhatsAppButton";
 import Estatisticas from "./components/Estatisticas";
+import Efeitos from "./components/Efeitos";
 import Home from "./pages/Home";
 import QuemSomos from "./pages/QuemSomos";
 import EducacaoAmbiental from "./pages/EducacaoAmbiental";
@@ -44,6 +45,7 @@ export default function App() {
       <Footer />
       <WhatsAppButton />
       <Estatisticas />
+      <Efeitos />
     </BrowserRouter>
   );
 }
