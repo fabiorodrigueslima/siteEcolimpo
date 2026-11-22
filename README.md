@@ -1,4 +1,50 @@
+<div align="center">
+
+<img src="public/og-ecolimpo.jpg" alt="Site da Cooperativa Ecolimpo" width="560"/>
+
 # Site da Cooperativa Ecolimpo
+
+**Site oficial da Cooperativa de Trabalho de Catadores Ecolimpo — São Sebastião (DF).**
+
+<a href="https://www.cooperaecolimpo.com.br"><img src="https://img.shields.io/badge/🌐_Ver_site_no_ar-www.cooperaecolimpo.com.br-0b5cad?style=for-the-badge" alt="Site no ar"/></a> <img src="https://img.shields.io/badge/status-no%20ar-success?style=for-the-badge" alt="status"/>
+
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/> <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/> <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
+
+</div>
+
+---
+
+## 📌 Sobre o projeto
+
+Site institucional da cooperativa de recicláveis onde eu atuo como Diretor Secretário. Apresenta a cooperativa, os dias da coleta seletiva, o atendimento a condomínios e a educação ambiental.
+
+## ✨ Funcionalidades
+
+- **Quem somos** e o impacto da cooperativa em números
+- **Coleta seletiva** em parceria com o SLU: dias e turnos
+- **Materiais** que a cooperativa recebe
+- Atendimento a **condomínios**
+- **Educação ambiental** e como se tornar **sócio-cooperado**
+- Contato direto pelo **WhatsApp**
+
+## 🧠 Destaques técnicos
+
+- **React + Vite** com páginas **pré-renderizadas** para aparecer melhor no Google (SEO)
+- **Sitemap**, imagem de compartilhamento e Vercel Analytics
+- Domínio próprio e hospedagem na **Vercel**
+- Testes automatizados do conteúdo do site
+
+## 🚀 Como rodar localmente
+
+```bash
+git clone https://github.com/fabiorodrigueslima/siteEcolimpo.git
+cd siteEcolimpo
+npm install
+npm run dev
+```
+
+<details>
+<summary><b>📚 Guia técnico completo</b> (configuração, comandos e publicação)</summary>
 
 Site oficial da **Cooperativa de Trabalho de Catadores Ecolimpo**, de São Sebastião (DF):
 <https://www.cooperaecolimpo.com.br>
@@ -121,3 +167,15 @@ tests/          verificações automáticas
 O arquivo `DADOS_PENDENTES.md` lista o que a cooperativa ainda precisa confirmar
 antes de publicar (por exemplo: autorização de parceiros e data de fundação).
 Não publique dados sem fonte e autorização.
+
+</details>
+
+---
+
+## 👨‍💻 Autor
+
+**Fabio Rodrigues de Lima** — Desenvolvedor Full Stack
+
+[![Portfólio](https://img.shields.io/badge/Portfólio-fabiorodriguesdev.com.br-0b5cad?style=flat-square)](https://fabiorodriguesdev.com.br)
+[![GitHub](https://img.shields.io/badge/GitHub-fabiorodrigueslima-181717?style=flat-square&logo=github)](https://github.com/fabiorodrigueslima)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Fabio%20Rodrigues-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/f%C3%A1bio-rodrigues-a89b543a4)
