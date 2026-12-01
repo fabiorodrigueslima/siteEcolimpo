@@ -465,9 +465,11 @@ button, input, textarea, select { font: inherit; }
 .footer-contact p, .footer-contact a { display: flex; align-items: flex-start; gap: 9px; margin: 0; }
 .footer-contact svg { flex: 0 0 auto; margin-top: 4px; }
 .footer-bottom { max-width: var(--content); margin: 40px auto 0; padding: 20px 0; border-top: 1px solid rgba(255,255,255,.16); text-align: center; color: #c6d7de; }
-.whatsapp-float { position: fixed; right: 18px; bottom: 18px; z-index: 900; min-height: 52px; display: inline-flex; align-items: center; gap: 8px; padding: 12px 18px; border-radius: 999px; color: #fff; background: #18864b; box-shadow: 0 10px 28px rgba(0,0,0,.22); text-decoration: none; font-weight: 850; }
-.whatsapp-float svg { font-size: 1.45rem; }
-.whatsapp-float::after { display: none; }
+/* Botão flutuante do WhatsApp: círculo verde só com o ícone (o nome fica no aria-label) */
+.whatsapp-float { position: fixed; right: 20px; bottom: 20px; z-index: 900; width: 60px; height: 60px; display: grid; place-items: center; border-radius: 50%; color: #fff; background: #25d366; box-shadow: 0 6px 18px rgba(0,0,0,.25); text-decoration: none; transition: transform .2s ease, background-color .2s ease, box-shadow .2s ease; }
+.whatsapp-float svg { width: 32px; height: 32px; }
+.whatsapp-float:hover { transform: translateY(-3px); background: #1ebe5d; box-shadow: 0 10px 24px rgba(0,0,0,.3); }
+.whatsapp-float:focus-visible { outline: 3px solid var(--brand-blue-dark); outline-offset: 4px; }
 
 @media (max-width: 980px) {
   .navbar-container { min-height: 76px; }
@@ -496,8 +498,8 @@ button, input, textarea, select { font: inherit; }
   .process-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
   .final-cta .button-row { justify-content: flex-start; }
   .footer-container { grid-template-columns: 1fr; }
-  .whatsapp-float { width: 54px; height: 54px; justify-content: center; padding: 0; }
-  .whatsapp-float span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .whatsapp-float { right: 16px; bottom: 16px; width: 56px; height: 56px; }
+  .whatsapp-float svg { width: 30px; height: 30px; }
 }
 
 @media (max-width: 380px) {
@@ -507,66 +509,6 @@ button, input, textarea, select { font: inherit; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
-}
-
-/*=============== WhatsApp Flutuante ------------------------------------*/
-
-/* ================= WHATSAPP FLUTUANTE ================= */
-
-.whatsapp-float {
-  position: fixed;
-  bottom: 20px;
-  right: 20px;
-
-  width: 60px;
-  height: 60px;
-  border-radius: 50%;
-
-  background: #25d366;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  font-size: 28px;
-  color: #fff;
-
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
-  z-index: 999;
-
-  transition: 0.3s ease;
-}
-
-/* HOVER */
-.whatsapp-float:hover {
-  transform: scale(1.1);
-  background: #1ebe5d;
-}
-
-/* ANIMAÇÃO PULSANDO */
-.whatsapp-float::after {
-  content: "";
-  position: absolute;
-  width: 60px;
-  height: 60px;
-  border-radius: 50%;
-  background: #25d366;
-  opacity: 0.4;
-  animation: pulse 1.5s infinite;
-}
-
-@keyframes pulse {
-  0% {
-    transform: scale(1);
-    opacity: 0.4;
-  }
-  70% {
-    transform: scale(1.6);
-    opacity: 0;
-  }
-  100% {
-    opacity: 0;
-  }
 }
 
 /*=============================== PAGES DO HOME =============================================================*/
@@ -2680,19 +2622,6 @@ button, input, textarea, select { font: inherit; }
     justify-content: center;
   }
 
-  .whatsapp-float {
-    width: 56px;
-    height: 56px;
-    font-size: 24px;
-    right: 16px;
-    bottom: 16px;
-  }
-
-  .whatsapp-float::after {
-    width: 56px;
-    height: 56px;
-  }
-
   .condominio-cta-final {
     margin-top: 4rem;
   }
@@ -2907,11 +2836,9 @@ html.efeitos .revelar.revelado { opacity: 1; transform: none; }
 .foto-destaque:hover, .foto-galeria img:hover, .page-hero img:hover, .hero-image img:hover,
 html.efeitos .foto-destaque.revelado:hover, html.efeitos .foto-galeria img.revelado:hover { transform: scale(1.02); box-shadow: 0 22px 48px rgba(3,43,73,.18); }
 
-/* Menu: sombra ao rolar a página; botão do WhatsApp */
+/* Menu: sombra ao rolar a página */
 .navbar { transition: box-shadow .3s ease, background-color .3s ease; }
 .navbar.navbar-rolada { box-shadow: 0 10px 30px rgba(3,43,73,.12); }
-.whatsapp-float { transition: transform .2s ease, box-shadow .2s ease; }
-.whatsapp-float:hover { transform: translateY(-3px) scale(1.04); box-shadow: 0 14px 32px rgba(0,0,0,.28); }
 
 /* Quem pediu "reduzir movimento" no sistema não vê animações */
 @media (prefers-reduced-motion: reduce) {
